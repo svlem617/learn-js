@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+
+<script>
+    let jindex;
+    var xindex;
+var x =[12,2,3,74,8,62,10]
+for (i=0; i<x.length;i++){
+    xindex=x[i]
+    for (j=0;j<x.length;j++){
+       jindex = x[j]
+        if (xindex < jindex){
+      let min = xindex;
+
+            x[i]=jindex
+            xindex=jindex
+            x[j]=min
+            jindex=min
+        }
+        console.log( i)
+        console.log( j)
+
+        console.log( x[i])
+        console.log( x[j])
+    }
+}
+
+console.log(x)
+
+
+
+var x =[12,2,3,74,8,62,10];
+
+for (let i = 0; i < x.length; i++) {
+  for (let j = 0; j < x.length; j++) {
+    if (x[i] > x[j]) {
+      let temp = x[i];
+      x[i] = x[j];
+      x[j] = temp;
+    }
+  }
+}
+
+console.log(x);
+
+
+</script>
+</html>
